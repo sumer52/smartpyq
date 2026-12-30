@@ -1,12 +1,20 @@
-# Smart PYQ - AI-Powered Previous Year Questions Platform
+# SmartPYQ — Legacy Development Repository
 
-## Portfolio overview and current scope
+Earlier SmartPYQ development repository for academic paper ingestion, search and AI-assisted question answering.
 
 [Project case study](https://sumer-ai-engineering-lab.vercel.app/projects/smartpyq/) · [Developer portfolio](https://sumer-ai-engineering-lab.vercel.app/)
 
-**Documented stack:** Python, FastAPI, Firebase/Firestore and earlier relational/document-processing experiments.
+## Project snapshot
 
-**Status:** Earlier development repository. Current project: https://github.com/sumer52/smartpyq-project. Do not assume these older deployment instructions reflect production. This documentation refresh does not constitute a new deployment or fresh end-to-end validation.
+| Area | Overview |
+| --- | --- |
+| **Engineering focus** | FastAPI, document processing, authentication, background tasks, earlier Firebase/Firestore and relational-storage experiments. |
+| **Technology stack** | Python, FastAPI, Firebase/Firestore and earlier relational/document-processing experiments. |
+| **Current scope** | Legacy development code. Use the current SmartPYQ repository for ongoing work; the instructions below are historical. |
+
+**Explore the repository:** [Current SmartPYQ repository](https://github.com/sumer52/smartpyq-project) · [Backend](app/) · [Tests](tests/) · [Legacy deployment guide](DEPLOYMENT_GUIDE.md)
+
+> Documentation and source manifest review only. Existing test results and deployment links are historical evidence; no new runtime verification or production promotion is implied.
 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)

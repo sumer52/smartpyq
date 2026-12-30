@@ -1,12 +1,19 @@
 # Smart PYQ - AI-Powered Previous Year Questions Platform
 
-[![CI/CD Pipeline](https://github.com/your-org/smart-pyq/actions/workflows/ci.yml/badge.svg)](https://github.com/your-org/smart-pyq/actions/workflows/ci.yml)
-[![Coverage](https://codecov.io/gh/your-org/smart-pyq/branch/main/graph/badge.svg)](https://codecov.io/gh/your-org/smart-pyq)
+## Portfolio overview and current scope
+
+[Project case study](https://sumer-ai-engineering-lab.vercel.app/projects/smartpyq/) · [Developer portfolio](https://sumer-ai-engineering-lab.vercel.app/)
+
+**Documented stack:** Python, FastAPI, Firebase/Firestore and earlier relational/document-processing experiments.
+
+**Status:** Earlier development repository. Current project: https://github.com/sumer52/smartpyq-project. Do not assume these older deployment instructions reflect production. This documentation refresh does not constitute a new deployment or fresh end-to-end validation.
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-green.svg)](https://fastapi.tiangolo.com/)
 
-A production-ready, scalable backend API for managing Previous Year Questions (PYQ) with AI-powered chatbot integration, multi-tenant architecture, and comprehensive paper management system.
+An earlier development backend API for managing Previous Year Questions (PYQ) with AI-powered chatbot integration, multi-tenant architecture, and comprehensive paper management system.
 
 ## 🚀 Features
 
@@ -56,7 +63,7 @@ A production-ready, scalable backend API for managing Previous Year Questions (P
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-org/smart-pyq.git
+git clone https://github.com/sumer52/smartpyq.git
 cd smart-pyq
 ```
 
@@ -129,7 +136,7 @@ docker run -d \
   --name smartpyq_postgres \
   -e POSTGRES_DB=smartpyq \
   -e POSTGRES_USER=smartpyq_user \
-  -e POSTGRES_PASSWORD=smartpyq_password \
+  -e POSTGRES_PASSWORD="$POSTGRES_PASSWORD" \
   -p 5432:5432 \
   postgres:15-alpine
 
@@ -173,32 +180,32 @@ PORT=8080
 DEBUG=true
 
 # Database
-DATABASE_URL=postgresql://user:pass@localhost:5432/smartpyq
+DATABASE_URL=# set your local database URL
 
 # Redis
 REDIS_URL=redis://localhost:6379/0
 CELERY_BROKER_URL=redis://localhost:6379/1
 
 # Authentication
-JWT_SECRET=your_super_secret_jwt_key_min_32_chars
+JWT_SECRET=
 JWT_ACCESS_EXPIRE_SECONDS=900
 JWT_REFRESH_EXPIRE_SECONDS=604800
 
 # AI APIs
-GEMINI_API_KEY=your_gemini_api_key
-OPENAI_API_KEY=your_openai_api_key  # Optional fallback
+GEMINI_API_KEY=
+OPENAI_API_KEY=  # Optional fallback
 
 # Storage (choose one)
 STORAGE_BACKEND=s3  # or 'firebase' or 'local'
 AWS_S3_BUCKET=your-bucket-name
 AWS_ACCESS_KEY_ID=your_access_key
-AWS_SECRET_ACCESS_KEY=your_secret_key
+AWS_SECRET_ACCESS_KEY=
 
 # Email
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=587
 SMTP_USERNAME=your_email@gmail.com
-SMTP_PASSWORD=your_app_password
+SMTP_PASSWORD=
 
 # Security
 ALLOWED_HOSTS=localhost,127.0.0.1,yourdomain.com
@@ -350,8 +357,8 @@ import httpx
 
 # Login
 response = httpx.post("http://localhost:8080/api/v1/auth/login", json={
-    "email": "user@university.edu",
-    "password": "secure_password"
+    "email": "user@example.invalid",
+    "password": "<your-local-password>"
 })
 token = response.json()["access_token"]
 
@@ -439,7 +446,7 @@ gcloud run deploy smartpyq-api \
   --platform managed \
   --region us-central1 \
   --allow-unauthenticated \
-  --set-env-vars="DATABASE_URL=postgresql://..." \
+  --set-env-vars="DATABASE_URL=# set your local database URL
   --set-env-vars="REDIS_URL=redis://..." \
   --memory 2Gi \
   --cpu 2 \
@@ -592,9 +599,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Deployment**: See `docs/deployment.md`
 
 ### Getting Help
-- **Issues**: [GitHub Issues](https://github.com/your-org/smart-pyq/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-org/smart-pyq/discussions)
-- **Email**: support@smartpyq.com
+- **Issues**: [GitHub Issues](https://github.com/sumer52/smartpyq/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/sumer52/smartpyq/discussions)
+
 
 ### Troubleshooting
 
@@ -636,5 +643,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Built with ❤️ using FastAPI, PostgreSQL, Redis, and modern Python practices.**
 
-For more information, visit our [documentation](https://docs.smartpyq.com) or [contact us](mailto:support@smartpyq.com).#   s m a r t p y q - p r o j e c t  
- 
+For more information, visit our [documentation](https://docs.smartpyq.com) or [contact us](mailto:support@smartpyq.com).# smartpyq-project
